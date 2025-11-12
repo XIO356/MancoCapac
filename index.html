@@ -13,31 +13,38 @@
       color: #000;
     }
 
+    /* ===============================
+       ENCABEZADO SUPERIOR
+    ================================== */
     header {
       background-color: #eab676;
       display: flex;
       align-items: center;
-      padding: 15px 25px;
       justify-content: center;
       position: relative;
+      padding: 25px 25px;  /* 🔸 Aumentado */
+      height: 120px;       /* 🔸 Aumentado */
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
     }
 
     header h1 {
-      font-size: 2em;
+      font-size: 2.5em;    /* 🔸 Tamaño del texto aumentado */
       text-align: center;
+      letter-spacing: 1px;
     }
 
+    /* Botón de volver */
     .volver {
       position: absolute;
       left: 20px;
       background-color: #fff0b3;
       border-radius: 50%;
-      width: 60px;
-      height: 60px;
+      width: 65px;
+      height: 65px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.8em;
+      font-size: 1.9em;
       text-decoration: none;
       color: black;
       border: 2px solid #000;
@@ -48,10 +55,13 @@
       transform: scale(1.1);
     }
 
+    /* ===============================
+       CONTENIDO PRINCIPAL
+    ================================== */
     main {
       display: flex;
       background-color: #ffbf00;
-      height: calc(100vh - 100px);
+      height: calc(100vh - 120px);
     }
 
     .izquierda {
@@ -63,7 +73,7 @@
 
     .izquierda img {
       width: 60%;
-      max-width: 300px;
+      max-width: 320px;
       border: 10px solid white;
       background-color: white;
       box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
@@ -83,10 +93,10 @@
     .dato {
       background-color: #ffeeb0;
       width: 80%;
-      padding: 20px;
+      padding: 22px;
       border-radius: 20px;
       text-align: center;
-      font-size: 1.3em;
+      font-size: 1.4em;
       box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
     }
 
@@ -106,6 +116,9 @@
       .dato {
         width: 90%;
       }
+      header h1 {
+        font-size: 2em;
+      }
     }
   </style>
 </head>
@@ -117,7 +130,7 @@
 
   <main>
     <div class="izquierda">
-      <img src="manco-capac.png" alt="Foto de Manco Cápac">
+      <img src="manco-capac.jpg" alt="Foto de Manco Cápac">
     </div>
     <div class="derecha">
       <div class="dato">Fundador del Imperio Inca y primer gobernante del Cusco.</div>
